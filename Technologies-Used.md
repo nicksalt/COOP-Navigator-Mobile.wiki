@@ -1,6 +1,7 @@
 # Development Technologies
 * React-native
-* Ionic
+* Travis CI
+* Front end testing: Cypress
 
 # IDEs
 * VSCode
@@ -10,4 +11,5 @@
 * Email
 
 # Project Management
-* Github Project Board
+* Trello board
+* Github WIKI
