@@ -1,48 +1,39 @@
-# Wednesday, January 15th, 10am
-CRX-C529
+#Thursday, January 23, 2020 10:00 AM
+Co-op Office Meeting Room
 
-Present: Nick, Reid, Rachel
+Present: Nick, Reid, Rachel, Marc-André (Co-op), Martin (uOttawa IT), Frank (uOttawa IT)
 
 Absent: None
 
-### Timing
-* Likely to be constrained by the co-op office this semester (branding, API etc.)
-* Nick to email co-op office to get UI from previous team
-* First meeting with Marc-Andre and Daniel is January, 23rd at 11:30am
-* If we are waiting for things to do we could get student's opinion on what they'd like in a co-op app
+### OneApp
+* Given to a broad look at the University's App strategy which is expected to launch in 2 years.
+* Our app will likely be one of the first in this suite, Co-op has gotten the go-ahead from IT to do this app now
+    * This means that we will need to strictly adhere to the look/feel that is envisioned for the future applications to be developed. Look/feel documentation/info will need to come from Central IT.
+* Key success factor of our app will be ability to integrate. It needs to be easy to tie-in once OneApp is ready.
 
-### Technologies
-* React Native project, everyone taking time to learn
-* CI: look at options that integrate with GitHub and are IDE independent 
-* Front end testing, maybe with Cypress
-* GitHub for source control (need to add prof and TA), merging into master only after testing
-* GitHub for sprint planning
-* Slack for communication 
-* Use another tool for issue tracking, something that integrates into our Slack, decision to try Trello, Nick to set up
-* Code Editors/IDEs don't need to be the same but Rachel and Nick at least are going to use VSCode
-* Need to find an Android device to test on, Nick might have one
+### API-First Approach
+* Currently, the Co-op Navigator directly calls a DB. We will be calling APIs for all data access.
+* Some (most?) of these APIs don't exist yet, we need to contact IT as soon as possible with a list of data we expect to want through the API.
+* The structure of existing APIs is completely user-focused (all calls are based on a student/employee)
 
-### Testing
-* Agreement not to do true TDD but write unit tests with every pull request
+### Expected Progress
+* Co-op does not seem pressed for us to meet any specific deadlines, trust us to have something to show them at the end of both this and the Fall semester.
+* Co-op is happy to receive weekly to bi-weekly email updates.
+    * We'll set up a mailing list and delegate making these weekly updates starting next week
+* Measure of success by the end of the Fall semester is that the app is available on both App Stores (iOS/Google Play)
+    * Eventually we will need uOttawa's App Store credentials for both stores, or hand the app over to them so they can place it on the stores
 
-### CI
-* CircleCI is free for the basic plan
-* TravisCI comes free with GitHub Student, lightweight, has Slack integration, good docs
-* Separate jobs for Android, iOS, and unit test builds
-* Decision to give TravisCI a try
-* Nick needs to sign up for the free TravisCI as he is owner of repo
+*** Next steps from us:
+* Come up with a comprehensive list of data we'd like to access through the APIs so that IT can start setting them up.
+    * By next week's Wednesday meeting
+* Come up with questions to ask Co-op students for more requirements gathering, use-case building
+    * By next week's Wednesday meeting
 
-### Roles?
-* Don't want to assign concrete roles now
-* Nick taking the lead on communication with co-op office
-
-### Meeting with Co-op
-* At meeting next Wednesday, come up with list of questions for co-op
-* Slack channel for updates to send weekly to co-op
-
+*** Next steps from Co-op/IT:
+* Provide us with the look/feel guidelines
+* SSO info/documentation
 
 ***
-
 
 # Wednesday, January 22nd, 10am
 CRX-C529
@@ -87,10 +78,46 @@ Absent: None
 
 Discussing of proposal, see related page
 
+***
 
+# Wednesday, January 15th, 10am
+CRX-C529
 
+Present: Nick, Reid, Rachel
 
+Absent: None
 
+### Timing
+* Likely to be constrained by the co-op office this semester (branding, API etc.)
+* Nick to email co-op office to get UI from previous team
+* First meeting with Marc-Andre and Daniel is January, 23rd at 11:30am
+* If we are waiting for things to do we could get student's opinion on what they'd like in a co-op app
 
+### Technologies
+* React Native project, everyone taking time to learn
+* CI: look at options that integrate with GitHub and are IDE independent 
+* Front end testing, maybe with Cypress
+* GitHub for source control (need to add prof and TA), merging into master only after testing
+* GitHub for sprint planning
+* Slack for communication 
+* Use another tool for issue tracking, something that integrates into our Slack, decision to try Trello, Nick to set up
+* Code Editors/IDEs don't need to be the same but Rachel and Nick at least are going to use VSCode
+* Need to find an Android device to test on, Nick might have one
 
+### Testing
+* Agreement not to do true TDD but write unit tests with every pull request
 
+### CI
+* CircleCI is free for the basic plan
+* TravisCI comes free with GitHub Student, lightweight, has Slack integration, good docs
+* Separate jobs for Android, iOS, and unit test builds
+* Decision to give TravisCI a try
+* Nick needs to sign up for the free TravisCI as he is owner of repo
+
+### Roles?
+* Don't want to assign concrete roles now
+* Nick taking the lead on communication with co-op office
+
+### Meeting with Co-op
+* At meeting next Wednesday, come up with list of questions for co-op
+* Slack channel for updates to send weekly to co-op
