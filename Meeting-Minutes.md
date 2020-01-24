@@ -23,13 +23,13 @@ Absent: None
 * Measure of success by the end of the Fall semester is that the app is available on both App Stores (iOS/Google Play)
     * Eventually we will need uOttawa's App Store credentials for both stores, or hand the app over to them so they can place it on the stores
 
-*** Next steps from us:
+### Next steps from us:
 * Come up with a comprehensive list of data we'd like to access through the APIs so that IT can start setting them up.
     * By next week's Wednesday meeting
 * Come up with questions to ask Co-op students for more requirements gathering, use-case building
     * By next week's Wednesday meeting
 
-*** Next steps from Co-op/IT:
+### Next steps from Co-op/IT:
 * Provide us with the look/feel guidelines
 * SSO info/documentation
 
