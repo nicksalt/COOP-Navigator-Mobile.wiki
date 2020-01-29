@@ -1,7 +1,7 @@
 # Thursday, January 23, 2020 10:00 AM
 Co-op Office Meeting Room
 
-Present: Nick, Reid, Rachel, Marc-André (Co-op), Martin (uOttawa IT), Francois (uOttawa IT)
+Present: Nick, Reid, Rachel, Marc-André (Co-op), Martin (uOttawa IT), François (uOttawa IT)
 
 Absent: None
 
