@@ -9,7 +9,7 @@ This a list of data required or data needed to be modified via an API. Priority 
     * **Maybe part of adfs, not sure.**
 * **Participate in Placement Selection/Status**
 * **Access job's student has applied to**
-    *** Including application status**
+    * **Including application status**
 * **Student's interviews (upcoming/history)**
 * **Student's ranking information**
 * User's program of study
