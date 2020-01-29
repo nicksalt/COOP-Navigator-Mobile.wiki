@@ -15,7 +15,7 @@ This a list of data required or data needed to be modified via an API.
 * **Student's interviews (upcoming/history)**
 * **Student's ranking information**
 * User's program of study
-* View student's evaluations
+* View student's evaluations (midterm, work-term report feedback, employer evaluation, student evaluation)
 * Access student's term history
 * View student resume
 
