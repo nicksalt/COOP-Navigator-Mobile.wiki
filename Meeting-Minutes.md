@@ -7,6 +7,9 @@ Absent: None
 ### API Information to Request
 * https://github.com/nicksalt/COOP-Navigator-Mobile/wiki/CO-OP-Navigator-API
 
+### Next Steps
+* Come up with survey questions for Co-op office by end of the week
+
 ***
 
 # Thursday, January 23, 2020 10:00 AM
