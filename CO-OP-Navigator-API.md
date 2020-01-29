@@ -5,17 +5,17 @@ This a list of data required or data needed to be modified via an API. Priority 
 ## Data Required from COOP via API
 
 ### Per User
-* User's program of study
 * **Confirmation that student is enrolled in COOP (can access Navigator)**
     *** Maybe part of adfs, not sure.**
 * **Participate in Placement Selection/Status**
-* Access student's term history
 * **Access job's student has applied to**
     *** Including application status**
-* View student resume
 * **Student's interviews (upcoming/history)**
 * **Student's ranking information**
+* User's program of study
 * View student's evaluations
+* Access student's term history
+* View student resume
 
 
 ### General CO-OP Information (Jobs Posted)
