@@ -20,8 +20,8 @@ This a list of data required or data needed to be modified via an API. Priority 
 
 ### General CO-OP Information (Jobs Posted)
 * **All open jobs (job #, employer, description, wage, title, address, number of positions available, etc.)**
-    * ** Programs of study employer is seeking**
-    * ** We can do filtering for job search on front-end, access to the entire list of open jobs would be adequate**
+    * **Programs of study employer is seeking**
+    * **We can do filtering for job search on front-end, access to the entire list of open jobs would be adequate**
 * Key dates (if upcoming key dates are stored in Navigator databases)
 
 ## Data to be Modified from Mobile-App via API
