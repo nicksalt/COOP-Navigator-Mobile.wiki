@@ -26,9 +26,9 @@ This a list of data required or data needed to be modified via an API. Priority 
 
 ## Data to be Modified from Mobile-App via API
 ### Per User
-*** Set placement status**
-*** Apply to jobs**
-*** Rank employers**
-*** Note interviews**
+* **Set placement status**
+* **Apply to jobs**
+* **Rank employers**
+* **Note interviews**
 * Update evaluations (midterm, student evaluation)
 * Edit resume
