@@ -1,3 +1,14 @@
+# Wednesday, January 29th, 2020 10:25 AM
+CRX-C542
+
+Present: Nick, Rachel, Reid
+Absent: None
+
+### API Information to Request
+* https://github.com/nicksalt/COOP-Navigator-Mobile/wiki/CO-OP-Navigator-API
+
+***
+
 # Thursday, January 23, 2020 10:00 AM
 Co-op Office Meeting Room
 
