@@ -6,7 +6,7 @@ This a list of data required or data needed to be modified via an API. Priority 
 
 ### Per User
 * **Confirmation that student is enrolled in COOP (can access Navigator)**
-    *** Maybe part of adfs, not sure.**
+    * **Maybe part of adfs, not sure.**
 * **Participate in Placement Selection/Status**
 * **Access job's student has applied to**
     *** Including application status**
