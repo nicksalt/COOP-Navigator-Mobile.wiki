@@ -1,6 +1,8 @@
 # CO-OP API Requirements
 
-This a list of data required or data needed to be modified via an API. Priority items are in bold.
+This a list of data required or data needed to be modified via an API. 
+
+#### **Priority items are in bold.**
 
 ## Data Required from COOP via API
 
