@@ -1,3 +1,41 @@
+# Friday, January 31st, 2020 7pm - Sprint Planning
+via Google Hangout
+
+Present: Rachel, Reid, Nick
+Absent: None
+
+### UI Mockups
+* No progress on getting code from previous team
+* Nick to create project on Figma -> sent link on Slack
+* Preliminary mockups for Wednesday
+* Take responsibility for different parts
+* Get pages worked out and then look at navigation (hamburger menu)
+* Reid: Job search and results
+* Rachel: Modelling basic data and relationships, interview
+* Nick: Home page, profile page, contact page
+
+#### UI Ideas
+* Home page similar to video (feed), later priority
+* Temporary homepage -> group of buttons linking to pages
+* Follow uOttawa brand guidelines from website until we hear back from Marketing Director
+
+### Infrastructure
+* Nick to take lead
+* Skeleton React project
+* Setting up CI
+* SSO not a priority for now
+* Look into Ionic for React -> Nick
+* Look into using something like SCSS
+* Lots of commenting!
+* Break everything down into components
+
+### Other
+* Reid to try to have a basic RN understanding by Wednesday
+* Rachel to create separate Wiki page for user stories
+* All tasks created and assigned in Trello
+
+***
+
 # Wednesday, January 29th, 2020 10:25 AM
 CRX-C542
 
