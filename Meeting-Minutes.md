@@ -2,6 +2,7 @@
 via Google Hangout
 
 Present: Rachel, Reid, Nick
+
 Absent: None
 
 ### UI Mockups
