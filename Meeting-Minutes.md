@@ -1,3 +1,56 @@
+# Wednesday, February 5th, 2020 10:00 AM
+MRT 022B
+
+Present: Rachel, Reid, Nick
+
+Absent: None
+
+### GitLab
+* Repo inside uOttawa GitLab
+* Wiki already moved over, will need to be moved again, no sidebar for meeting minutes
+* Still need to transfer CI (Travis to built-in GitLab CI) 
+* Will need to give access to prof and TA
+* Later on: ask about storing key for API
+* Move to GitLab's KanBan boards once we have access (away from Trello) -> add backlog
+
+### Questions for Co-op Student Survey
+* Never got a copy of survey from previous team
+* Ranking of features in terms of personal importance
+* Gather information on program, terms completed
+* What notifications would be important to you?
+* What currently frustrates you about the user interface of the co-op nav?
+* Rachel to create survey and send to Reid and Nick tonight
+* Send to co-op and prof tomorrow morning
+
+### Data Modelling
+* Until we know structure, put in backlog
+
+### Brand Guidelines
+* Primary font is Myriad Pro, digital font is Roboto
+* At some point we will need to download Myriad Pro, used in headers on uOttawa site and in uOttawa emails
+* Might need to contact uOttawa IT for access to Myriad Pro
+* Do everything in Roboto for now
+* Note to be aware that a few corporate colours have tints
+
+### Bilingualism
+* Where to pull language info from, do we get it from SSO?
+* For now use device language, default to French 
+
+### Figma
+* Use percentages on the screen, not absolute
+* Mockups for iOS only -> Figma design kit
+* Push forward on design this sprint
+* Reid to send initial mockups to Brand Director for feedback
+
+### Sprint Planning
+* Survey draft to co-op and prof
+* Mockups finished
+* Migration to GitLab
+* Continue to learn React Native
+ 
+
+***
+
 # Friday, January 31st, 2020 7pm - Sprint Planning
 via Google Hangout
 
